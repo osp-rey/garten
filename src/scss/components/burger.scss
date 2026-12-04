@@ -1,0 +1,149 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.burger-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 110;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease;
+
+  &._active {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+.burger {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 600px;
+  max-width: 100%;
+  background-color: var(--pearl);
+  z-index: 120;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-100%);
+
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease,
+    transform 0.4s ease;
+
+  &._open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  &__body {
+    padding: 50px 80px;
+    @include laptop-middle {
+      padding: 30px 50px;
+    }
+    @include laptop-min {
+      padding: 30px;
+    }
+    @include tablet-min {
+      padding: 16px 10px;
+    }
+  }
+  &__head {
+    margin-bottom: 70px;
+    @include laptop-middle {
+      margin-bottom: 50px;
+    }
+    @include laptop-min {
+      margin-bottom: 40px;
+    }
+  }
+  &__close {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    cursor: pointer;
+    user-select: none;
+    gap: 20px;
+
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+    @include tablet-min {
+      font-size: 13px;
+    }
+
+    i {
+      font-size: 22px;
+      color: var(--secondary);
+      flex-shrink: 0;
+
+      @include laptop-min {
+        font-size: 18px;
+      }
+    }
+  }
+  &__nav {
+  }
+  &__list {
+    margin-bottom: 70px;
+    @include laptop-middle {
+      margin-bottom: 50px;
+    }
+    @include laptop-min {
+      margin-bottom: 40px;
+    }
+
+    li {
+      border-bottom: 1px solid rgba(161, 159, 154, 0.15);
+
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--secondary);
+      }
+    }
+    li[data-burger-tab-btn] {
+      @include flex-between;
+      cursor: pointer;
+
+      transition: color 0.3s ease;
+
+      @include hover {
+        color: var(--secondary);
+      }
+
+      i {
+        font-size: 18px;
+        flex-shrink: 0;
+      }
+    }
+    a {
+      display: block;
+      padding: 20px 0px;
+
+      font-size: 24px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+
+      @include laptop-middle {
+        font-size: 20px;
+      }
+      @include laptop-min {
+        padding: 15px 0px;
+      }
+    }
+  }
+}

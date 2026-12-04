@@ -1,0 +1,22 @@
+@use "./base/fonts";
+@use "./base/normalize";
+@use "./base/vars";
+@use "./base/templates";
+@use "./base/settings";
+@use "./base/media";
+@use "./base/body-config";
+@use "./base/config-container";
+@use "./base/cf7";
+
+@use "./ui/button";
+@use "./ui/list";
+@use "./ui/title";
+@use "./ui/tab";
+@use "./ui/lang-toggle";
+@use "./ui/social";
+@use "./ui/_scrollbar";
+
+@use "./components/header";
+@use "./components/burger";
+
+@use "./components/footer";

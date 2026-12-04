@@ -1,0 +1,44 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.lang-toggle {
+  display: flex;
+  flex-shrink: 0;
+}
+.lang-toggle-item {
+  --color: rgba(42, 42, 42, 0.5);
+  --color-h: var(--black);
+  --offset: 10px;
+
+  padding: 0 var(--offset);
+
+  color: var(--color);
+  cursor: pointer;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  user-select: none;
+
+  transition: color .3s ease;
+  @include tablet-min {
+    --offset: 5px;
+    font-size: 13px;
+  }
+  @include hover {
+    color: var(--color-h);
+  }
+  &._active {
+    pointer-events: none;
+    color: var(--color-h);
+  }
+
+  &:not(:last-child) {
+    border-right: 1px solid rgba(42, 42, 42, 0.2);
+  }
+  &:first-child {
+    padding-left: 0;
+  }
+  &:last-child {
+    padding-right: 0;
+  }
+}

@@ -1,0 +1,160 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.header {
+  position: sticky;
+  background-color: white;
+  z-index: 100;
+
+  &__top {
+    padding: 15px 0px;
+    border-bottom: 1px solid rgba(161, 159, 154, 0.2);
+    @include laptop-min {
+      display: none;
+    }
+  }
+  &__top-wrap {
+    @include flex-between;
+    gap: 30px;
+  }
+  &__text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+
+    &::before {
+      display: block;
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background-color: var(--primary);
+    }
+  }
+  &__main {
+    padding: 15px 0px;
+  }
+  &__row {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 30px;
+  }
+  &__main-start {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    @include desktop-big {
+      gap: 30px;
+    }
+  }
+  &__burger-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+
+    user-select: none;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+    @include tablet-min {
+      font-size: 13px;
+    }
+
+    i {
+      font-size: 5px;
+      color: var(--secondary);
+      flex-shrink: 0;
+    }
+  }
+  &__address {
+    font-size: 15px;
+    @include laptop-min {
+      display: none;
+    }
+  }
+  &__logo {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+
+    @include laptop {
+      width: 160px;
+    }
+    @include tablet-min {
+      width: 120px;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+  }
+  &__contacts {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 50px;
+    @include desktop-big {
+      gap: 30px;
+    }
+    @include desktop {
+      gap: 20px;
+    }
+    @include laptop-min {
+      display: none;
+    }
+  }
+  &__tel {
+    font-weight: 500;
+    font-size: 20px;
+
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+    @include desktop-big {
+      font-size: 18px;
+    }
+  }
+  &__btn {
+    padding: 16px 36px !important;
+    flex-shrink: 0;
+    @include desktop-big {
+      font-size: 16px;
+    }
+    @include laptop {
+      display: none;
+    }
+  }
+  &__mob {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    @media (min-width: 1026px) {
+      display: none;
+    }
+  }
+  &__mob-tel {
+    display: block;
+    color: var(--primary);
+    font-size: 22px;
+    transition: color .3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+
+    i {
+      display: block;
+    }
+  }
+}

@@ -1,0 +1,24 @@
+@use '../base/templates' as *;
+@use '../base/media' as *;
+
+.social {
+  flex-shrink: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.social-item {
+  --color: var(--primary);
+  --color-h: var(--secondary);
+
+  @include flex-center;
+  width: 25px;
+  height: 25px;
+
+  color: var(--color);
+  font-size: 22px;
+  transition: color .3s ease;
+  @include hover {
+    color: var(--color-h);
+  }
+}

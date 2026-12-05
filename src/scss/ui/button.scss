@@ -11,6 +11,9 @@
   --radius: var(--radius-rt);
   --radius-h: 0px;
 
+  --color-icon: white;
+  --colr-icon-h: white;
+
   @include flex-center;
   width: fit-content;
   cursor: pointer;
@@ -42,5 +45,25 @@
     background-color: var(--background-h);
     border-color: var(--border-h);
     border-radius: var(--radius-h);
+
+    i {
+      color: var(--colr-icon-h);
+    }
+  }
+
+  &._outline {
+    --border: var(--primary);
+    --background: transparent;
+    --color: var(--black);
+    --border-h: var(--primary);
+    --background-h: transparent;
+    --color-h: var(--black);
+
+    --color-icon: var(--secondary);
+    --colr-icon-h: var(--secondary);
+  }
+
+  i {
+    color: var(--color-icon);
   }
 }

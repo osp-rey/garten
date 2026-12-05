@@ -1,13 +1,14 @@
-<div class="burger-overlay _active" data-burger-close id="burger-overlay"></div>
-<div class="burger _open _scrollbar" id="burger">
-  <div class="burger__body">
+<div class="burger-overlay" data-burger-close id="burger-overlay"></div>
+<div class="burger" id="burger">
+  <div class="burger__body _scrollbar">
+    <img src="@img/branch-opacity.png" alt="image" class="burger__bg-decor">
     <div class="burger__head">
       <div class="burger__close" data-burger-close>
         <i class="icon-close"></i>
         <span>МЕНЮ</span>
       </div>
     </div>
-    <div class="_active _show" data-burger-tab="tab-start">
+    <div class="burger__tab _active _show" data-burger-tab="tab-start">
       <nav class="burger__nav">
         <ul class="list burger__list">
           <li><a href="#">Главная</a></li>
@@ -24,9 +25,36 @@
         </ul>
       </nav>
     </div>
-    <div class="lang-toggle">
-      <div class="lang-toggle-item _active">RU</div>
-      <div class="lang-toggle-item">EN</div>
+    <div class="burger__tab" data-burger-tab="tab-0">
+      <div class="burger__btn-prev" data-burger-tab-btn="tab-start">
+        <i class="icon-prev"></i>
+        <span>Вернуться назад</span>
+      </div>
+      <ul class="list burger__list">
+        <li><a href="#">Свадьба</a></li>
+        <li><a href="#">День рождения</a></li>
+        <li><a href="#">Бизнес встреча</a></li>
+        <li><a href="#">Выпускной</a></li>
+      </ul>
+    </div>
+    <div class="burger__bottom">
+      <div class="burger__address">г. Калининград, ул. Пушкина, д. 7</div>
+      <div class="burger__text">Сейчас работает до 08:00</div>
+    </div>
+    <div class="burger__bottom-row">
+      <div class="lang-toggle">
+        <div class="lang-toggle-item _active">RU</div>
+        <div class="lang-toggle-item">EN</div>
+      </div>
+      <a href="tel:+78888888888" class="burger__tel">+7 (888) 888-88-88</a>
+      <div class="social">
+        <a href="#" target="_blank" rel="nofollow" class="social-item _tg">
+          <i class="icon-tg"></i>
+        </a>
+        <a href="#" target="_blank" rel="nofollow" class="social-item _max">
+          <i class="icon-max"></i>
+        </a>
+      </div>
     </div>
   </div>
 </div>

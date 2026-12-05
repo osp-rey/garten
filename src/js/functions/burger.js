@@ -5,13 +5,7 @@ export default function burger() {
     const burgerOverlay = document.querySelector("#burger-overlay");
     const burgerOpen = document.querySelector("#burger-open");
     const burgerCloses = document.querySelectorAll("[data-burger-close]");
-    const burgerAnchors = burger.querySelectorAll("a[href^='/#']");
-
-    burgerAnchors.forEach((anchor) => {
-      anchor.addEventListener("click", () => {
-        handleClose();
-      });
-    });
+    const burgerTabButtons = burger.querySelectorAll("[data-burger-tab-btn]");
 
     burgerOpen.addEventListener("click", () => {
       if (burger.classList.contains("_open")) {
@@ -43,5 +37,30 @@ export default function burger() {
     window.visualViewport.addEventListener("scroll", updateHeightBurger);
 
     updateHeightBurger();
+
+    if (burgerTabButtons.length) {
+      const tabs = burger.querySelectorAll("[data-burger-tab]");
+      burgerTabButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.burgerTabBtn;
+          const tab = burger.querySelector(`[data-burger-tab="${id}"]`);
+
+          if (!tab) return;
+
+          tabs.forEach((t) => {
+            t.classList.remove("_show");
+            setTimeout(() => {
+              t.classList.remove("_active");
+            }, 150);
+          });
+          setTimeout(() => {
+            tab.classList.add("_active");
+            setTimeout(() => {
+              tab.classList.add("_show");
+            }, 150);
+          }, 150);
+        });
+      });
+    }
   }
 }

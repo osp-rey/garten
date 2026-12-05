@@ -19,9 +19,6 @@
 }
 .burger {
   position: fixed;
-  display: flex;
-  flex-direction: column;
-  overflow-y: auto;
   top: 0;
   left: 0;
   height: 100%;
@@ -46,7 +43,11 @@
   }
 
   &__body {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
     padding: 50px 80px;
+    height: 100%;
     @include laptop-middle {
       padding: 30px 50px;
     }
@@ -94,6 +95,47 @@
       @include laptop-min {
         font-size: 18px;
       }
+    }
+  }
+  &__tab {
+    display: none;
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+
+    &._active {
+      display: block;
+    }
+    &._show {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+    }
+  }
+  &__btn-prev {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    padding: 20px 0px;
+
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    user-select: none;
+    border-bottom: 1px solid rgba(161, 159, 154, 0.15);
+
+    transition: color 0.3s ease;
+
+    @include hover {
+      color: var(--secondary);
+    }
+
+    i {
+      font-size: 18px;
     }
   }
   &__nav {
@@ -145,5 +187,77 @@
         padding: 15px 0px;
       }
     }
+  }
+  &__bottom {
+    margin-top: auto;
+    @include laptop-min {
+      padding-top: 20px;
+      border-top: 1px solid rgba(161, 159, 154, 0.15);
+    }
+  }
+  &__address {
+    @media (min-width: 1026px) {
+      display: none;
+    }
+    @include tablet-min {
+      font-size: 15px;
+    }
+  }
+  &__text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+
+    @media (min-width: 1026px) {
+      display: none;
+    }
+    @include tablet-min {
+      font-size: 15px;
+    }
+
+    &::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background-color: var(--primary);
+    }
+  }
+  &__bottom-row {
+    @include flex-between;
+    gap: 15px;
+    @include laptop-min {
+      padding-top: 20px;
+      margin-top: 20px;
+      border-top: 1px solid rgba(161, 159, 154, 0.15);
+    }
+
+    .social {
+      @media (min-width: 1026px) {
+        display: none;
+      }
+    }
+  }
+  &__tel {
+    font-weight: 500;
+    font-size: 18px;
+
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+    @media (min-width: 1026px) {
+      display: none;
+    }
+  }
+  &__bg-decor {
+    position: absolute;
+    right: -70px;
+    bottom: -70px;
+    width: 405px;
+    pointer-events: none;
+    z-index: -1;
   }
 }

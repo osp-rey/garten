@@ -15,8 +15,11 @@
 @use "./ui/lang-toggle";
 @use "./ui/social";
 @use "./ui/_scrollbar";
+@use "./ui/breadcrumbs";
 
 @use "./components/header";
 @use "./components/burger";
+
+@use "./components/s-menu";
 
 @use "./components/footer";

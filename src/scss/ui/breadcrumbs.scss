@@ -1,0 +1,28 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.breadcrumbs {
+  .aioseo-breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .aioseo-breadcrumb {
+    font-size: 15px;
+    color: var(--dawn);
+    a {
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--black);
+      }
+    }
+  }
+  .aioseo-breadcrumb-separator {
+    font-size: 0px;
+    display: block;
+    width: 12px;
+    height: 10px;
+    background: url("@img/next-dawn.svg") center / 100% auto no-repeat;
+  }
+}

@@ -1,3 +1,6 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
 :root {
   --black: #2a2a2a;
   --primary: #1e3a2f;
@@ -10,8 +13,36 @@
   --color-text: var(--black);
   --background: white;
   --pearl: #e7e1d8;
+  --error-color: #dc3232;
 
   --radius-rt: 0px 30px 0px 0px;
+  --radius-rb: 0px 0px 30px 0px;
+  --radius-lt: 30px 0px 0px 0px;
+  --radius-lb: 0px 0px 0px 30px;
+
+  --radius-rt-big: 0px 70px 0px 0px;
+  --radius-rb-big: 0px 0px 70px 0px;
+  --radius-lt-big: 70px 0px 0px 0px;
+  --radius-lb-big: 0px 0px 0px 70px;
 
   --offset-left: 140px;
+
+  @include desktop {
+    --offset-left: 80px;
+  }
+  @include laptop {
+    --offset-left: 50px;
+    --radius-rt-big: 0px 55px 0px 0px;
+    --radius-rb-big: 0px 0px 55px 0px;
+    --radius-lt-big: 55px 0px 0px 0px;
+    --radius-lb-big: 0px 0px 0px 55px;
+  }
+  @include laptop-min {
+    --offset-left: 0px;
+
+    --radius-rt-big: 0px 40px 0px 0px;
+    --radius-rb-big: 0px 0px 40px 0px;
+    --radius-lt-big: 40px 0px 0px 0px;
+    --radius-lb-big: 0px 0px 0px 40px;
+  }
 }

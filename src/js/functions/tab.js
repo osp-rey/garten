@@ -10,7 +10,7 @@ export default function tab() {
           .querySelector(".tabs-nav")
           .querySelectorAll("[data-tab-btn]");
         const allTabs = [];
-        const allTabsContents = container.querySelectorAll(".tabs-content");
+        const allTabsContents = container.querySelectorAll(":scope > .tabs-content");
         allTabsContents.forEach((tabsContent) => {
           const tabs = Array.from(tabsContent.children).filter((child) =>
             child.hasAttribute("data-tab"),

@@ -11,7 +11,7 @@
   background-color: var(--background);
   font-size: 18px;
   
-  @include laptop-middle {
+  @include laptop-min {
     font-size: 16px;
   }
 

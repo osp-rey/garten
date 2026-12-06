@@ -1,0 +1,57 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.fancybox__backdrop {
+  backdrop-filter: blur(5px);
+  background: rgba(0, 0, 0, 0.5);
+}
+.modal {
+  cursor: auto;
+  display: none;
+  background-color: var(--pearl);
+  color: var(--black);
+  width: 550px;
+  max-width: 100%;
+  padding: 50px;
+  @include tablet-min {
+    padding: 40px 20px;
+  }
+
+  &__body {
+    width: 100%;
+  }
+  &__close {
+    @include flex-center;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    font-size: 18px;
+    opacity: 0.5;
+
+    transition: opacity 0.3s ease;
+    @include hover {
+      opacity: 1;
+    }
+    @include tablet-min {
+      top: 10px;
+      right: 10px;
+    }
+  }
+  &__form {
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .check-wrap {
+      margin-top: 20px;
+    }
+    .btn-s {
+      width: 100%;
+      margin-top: 20px;
+    }
+  }
+}

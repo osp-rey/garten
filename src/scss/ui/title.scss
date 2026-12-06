@@ -6,4 +6,20 @@
   font-size: 52px;
   text-transform: lowercase;
   margin: 0;
+
+  @include desktop {
+    font-size: 48px;
+  }
+  @include laptop {
+    font-size: 44px;
+  }
+  @include laptop-middle {
+    font-size: 40px;
+  }
+  @include laptop-min {
+    font-size: 36px;
+  }
+  @include tablet {
+    font-size: 32px;
+  }
 }

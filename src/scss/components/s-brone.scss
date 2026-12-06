@@ -1,0 +1,38 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-brone {
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  &__body {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    border-radius: var(--radius-rt-big);
+    z-index: 1;
+    background-color: var(--pearl);
+    padding: 70px 100px;
+  }
+  &__body-decor {
+    position: absolute;
+    display: block;
+    pointer-events: none;
+    width: 415px;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  &__items {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  &__item {
+  }
+  &__item-text {
+  }
+  &__gallery {
+  }
+}

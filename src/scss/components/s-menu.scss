@@ -1,7 +1,9 @@
-@use '../base/templates' as *;
-@use '../base/media' as *;
+@use "../base/templates" as *;
+@use "../base/media" as *;
 
 .s-menu {
+  position: relative;
+  z-index: 1;
   &__head {
     padding: 60px 0px;
     background-color: var(--pampas);
@@ -14,10 +16,17 @@
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    flex-wrap: wrap;
     gap: 30px;
     padding-left: var(--offset-left);
     margin-top: 70px;
+
+    @include laptop-middle {
+      margin-top: 45px;
+      flex-wrap: wrap;
+    }
+    @include laptop-min {
+      margin-top: 30px;
+    }
   }
   &__head-content {
     flex: 0 1 750px;
@@ -25,6 +34,129 @@
   &__head-buttons {
     display: flex;
     gap: 20px;
+    row-gap: 15px;
     flex-shrink: 0;
+    @include laptop-min {
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .btn-s {
+      @include tablet-min {
+        width: 100%;
+      }
+    }
+  }
+  &__nav {
+    position: relative;
+    z-index: 1;
+
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0px 0px 50% 0px;
+      background-color: var(--pampas);
+      z-index: -1;
+    }
+  }
+  &__nav-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    @include tablet {
+      gap: 10px;
+    }
+    .btn-s {
+      padding-top: 20px;
+      padding-bottom: 20px;
+      flex: 0 1 250px;
+      @include tablet {
+        flex: 1;
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+    }
+  }
+  &__main {
+    position: relative;
+    overflow: hidden;
+    padding: 70px 0px;
+
+    @include laptop-min {
+      padding: 55px 0px;
+    }
+    @include tablet {
+      padding: 40px 0px;
+    }
+
+    &._bottom-line {
+      @include laptop-min {
+        padding-bottom: 0;
+        .s-menu__btn-more {
+          &::after {
+            position: absolute;
+            content: "";
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 30px;
+            background-color: var(--pampas);
+            z-index: -1;
+          }
+        }
+      }
+    }
+  }
+  &__main-nav {
+    margin-bottom: 70px;
+    @include laptop {
+      margin-bottom: 55px;
+    }
+    @include laptop-min {
+      margin-bottom: 40px;
+    }
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    row-gap: 50px;
+
+    @include laptop-middle {
+      row-gap: 40px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @include laptop-min {
+      padding-bottom: 40px;
+    }
+    @include tablet {
+      gap: 15px;
+      row-gap: 20px;
+    }
+    @include tablet-min {
+      grid-template-columns: 1fr;
+    }
+
+    .card-product {
+      height: 100%;
+    }
+    [data-more-item] {
+      @media (min-width: 1026px) {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @include laptop-min {
+        &:nth-child(-n + 6) {
+          display: block;
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  }
+  &__btn-more {
+    min-width: 190px;
+    margin: auto;
   }
 }

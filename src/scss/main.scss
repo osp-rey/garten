@@ -16,10 +16,18 @@
 @use "./ui/social";
 @use "./ui/_scrollbar";
 @use "./ui/breadcrumbs";
+@use "./ui/content-box";
+@use "./ui/sect";
+@use "./ui/card-product";
+@use "./ui/more-item";
+@use "./ui/form";
+@use "./ui/radius";
 
 @use "./components/header";
 @use "./components/burger";
+@use "./components/modal";
 
 @use "./components/s-menu";
+@use "./components/s-brone";
 
 @use "./components/footer";

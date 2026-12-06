@@ -23,6 +23,7 @@
   padding: 24px 48px;
   border-radius: var(--radius);
   gap: 20px;
+  flex-shrink: 0;
 
   user-select: none;
   font-size: 18px;
@@ -51,6 +52,18 @@
     }
   }
 
+  &._pearl {
+    --border: var(--pearl);
+    --background: var(--pearl);
+    --color: var(--black);
+    --border-h: var(--primary);
+    --background-h: var(--primary);
+    --color-h: white;
+    --radius: var(--radius-rt);
+
+    --color-icon: var(--black);
+    --colr-icon-h: white;
+  }
   &._outline {
     --border: var(--primary);
     --background: transparent;
@@ -63,7 +76,22 @@
     --colr-icon-h: var(--secondary);
   }
 
+  &._rect {
+    --radius: 0px;
+  }
+
   i {
     color: var(--color-icon);
+  }
+
+  &._active {
+    color: var(--color-h);
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    border-radius: var(--radius-h);
+
+    i {
+      color: var(--colr-icon-h);
+    }
   }
 }

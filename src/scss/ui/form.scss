@@ -1,0 +1,124 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.form-control {
+  width: 100%;
+}
+
+.input {
+  --background: transparent;
+  --border: var(--dawn);
+  --color: var(--black);
+  --background-h: rgba(255, 255, 255, 0.2);
+  --border-h: var(--secondary);
+  --color-h: var(--black);
+
+  width: 100%;
+  outline: none;
+  padding: 20px 0px;
+  border: none;
+  background-color: var(--background);
+  border-bottom: 1px solid var(--border);
+
+  font-size: 18px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+
+  &::placeholder {
+    color: inherit;
+    opacity: 0.7;
+  }
+  &:focus {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  @include laptop-min {
+    font-size: 16px;
+    padding: 15px 0px;
+  }
+  @include hover {
+    background-color: var(--background-h);
+    border-color: var(--border-h);
+    color: var(--color-h);
+  }
+
+  &.wpcf7-not-valid {
+    --background: transparent;
+    --border: var(--error-color);
+    --color: var(--error-color);
+    --background-h: rgba(255, 255, 255, 0.2);
+    --border-h: var(--error-color);
+    --color-h: var(--error-color);
+  }
+}
+
+.check-wrap {
+  position: relative;
+  z-index: 1;
+
+  input[type="checkbox"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: -1;
+
+    &:checked + .wpcf7-list-item-label {
+      &::before {
+        background: var(--url) center / 12px auto no-repeat;
+        border-color: var(--border-a);
+        background-color: var(--background-a);
+      }
+    }
+  }
+  .wpcf7-list-item {
+    margin: 0;
+  }
+
+  .wpcf7-list-item-label {
+    --color: rgba(42, 42, 42, 0.5);
+    --color-a: var(--black);
+    --color-a-h: var(--secondary);
+
+    display: flex;
+    align-items: start;
+    gap: 15px;
+    cursor: pointer;
+    font-size: 14px;
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--color-a);
+      transition: color 0.3s ease;
+      @include hover {
+        color: var(--color-a-h);
+      }
+    }
+
+    &::before {
+      --border: rgba(42, 42, 42, 0.5);
+      --border-a: var(--secondary);
+      --url: url("@img/check-white.svg");
+      --background: transparent;
+      --background-a: var(--secondary);
+
+      content: "";
+      flex-shrink: 0;
+      display: block;
+      width: 16px;
+      height: 16px;
+      border: 1px solid var(--border);
+      background-color: var(--background);
+
+      transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.breadcrumbs .aioseo-breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.breadcrumbs .aioseo-breadcrumb {
+  font-size: 15px;
+  color: var(--dawn);
+}
+
+.breadcrumbs .aioseo-breadcrumb a {
+  transition: color 0.3s ease;
+}
+
+.breadcrumbs .aioseo-breadcrumb-separator {
+  font-size: 0px;
+  display: block;
+  width: 12px;
+  height: 10px;
+  background: url("../img/next-dawn.svg") center/100% auto no-repeat;
+}
+
+@media (any-hover: hover) {
+  .breadcrumbs .aioseo-breadcrumb a:hover {
+    color: var(--black);
+  }
+}
+
+@media (hover: none) {
+  .breadcrumbs .aioseo-breadcrumb a:active {
+    color: var(--black);
+  }
+}

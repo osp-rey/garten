@@ -1,6 +1,16 @@
 @use "../base/templates" as *;
 @use "../base/media" as *;
 
+.sect-head {
+  margin-bottom: 70px;
+  @include laptop {
+    margin-bottom: 55px;
+  }
+  @include laptop-min {
+    margin-bottom: 40px;
+  }
+}
+
 .sect-p {
   padding: 150px 0px;
 

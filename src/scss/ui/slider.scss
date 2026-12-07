@@ -1,0 +1,136 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.slider-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 50px;
+  @include laptop-middle {
+    margin-top: 40px;
+  }
+  @include laptop-min {
+    margin-top: 25px;
+  }
+}
+.slider-arrows {
+  display: flex;
+  gap: 20px;
+  flex-shrink: 0;
+}
+.slider-arrow {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  width: 60px;
+  height: 15px;
+  transition: width 0.3s ease;
+  font-size: 15px;
+
+  transition:
+    width 0.3s ease,
+    opacity 0.3s ease,
+    color 0.3s ease;
+
+  @include tablet {
+    width: 40px;
+    height: 10px;
+  }
+  @include hover {
+    color: var(--secondary);
+  }
+
+  &.swiper-button-disabled {
+    pointer-events: none;
+    opacity: 0.2;
+    width: 30px;
+    @include tablet {
+      width: 20px;
+    }
+  }
+  &.swiper-button-lock {
+    display: none;
+  }
+
+  &._prev {
+    i {
+      left: 0;
+    }
+  }
+  &._next {
+    i {
+      right: 0;
+    }
+  }
+
+  i {
+    position: absolute;
+  }
+}
+.slider-pagination {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+
+  @include laptop {
+    gap: 15px;
+  }
+  @include laptop-min {
+    gap: 10px;
+  }
+  @include tablet {
+    gap: 5px;
+  }
+
+  .swiper-pagination-bullet {
+    --background: rgba(30, 58, 47, 0.2);
+    --background-h: var(--primary);
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: auto !important;
+    border-radius: 0px !important;
+    opacity: 1 !important;
+    flex: 1;
+    margin: 0 !important;
+    background: none;
+    padding: 7px 0px;
+
+    transition: flex 0.3s ease;
+
+    @include hover {
+      &::after {
+        right: 0;
+      }
+    }
+
+    &.swiper-pagination-bullet-active {
+      flex-basis: 15%;
+      &::after {
+        right: 0;
+      }
+    }
+
+    &::before,
+    &::after {
+      position: absolute;
+      content: "";
+      left: 0;
+      height: 1px;
+
+      transition: right 0.3s ease-in;
+    }
+    &::before {
+      background-color: var(--background);
+      right: 0;
+    }
+    &::after {
+      background-color: var(--background-h);
+      right: 100%;
+      z-index: 1;
+    }
+  }
+}

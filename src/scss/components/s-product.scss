@@ -1,0 +1,152 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-product {
+  @include laptop-min {
+    overflow: hidden;
+  }
+  &__wrap {
+    display: flex;
+    align-items: start;
+    @include laptop-min {
+      display: block;
+    }
+  }
+  &__main {
+    position: sticky;
+    top: 0;
+    padding: 60px 80px;
+
+    @include desktop {
+      padding: 40px 55px;
+    }
+    @include laptop {
+      padding: 40px 30px;
+    }
+    @include laptop-min {
+      position: static;
+      width: 100%;
+      padding: 40px 15px;
+    }
+    @include tablet {
+      padding: 20px 10px 70px 10px;
+    }
+
+    .breadcrumbs {
+      margin-bottom: 20px;
+    }
+  }
+  &__slider-wrap {
+    margin-top: 40px;
+    @media (min-width: 1026px) {
+      display: none;
+    }
+  }
+  &__info {
+    @include flex-between;
+    flex-wrap: wrap;
+    padding: 15px 30px;
+    gap: 15px;
+    margin-top: 70px;
+    background-color: white;
+    @include desktop {
+      margin-top: 50px;
+    }
+    @include laptop-min {
+      overflow: visible !important;
+      margin-top: 40px;
+    }
+    @include tablet {
+      padding: 15px;
+    }
+  }
+  &__info-list {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      &:not(:last-child) {
+        &::after {
+          content: "•";
+          color: var(--pearl);
+        }
+      }
+      span {
+        color: var(--dawn);
+      }
+    }
+  }
+  &__content {
+    margin-top: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(161, 159, 154, 0.2);
+    @include tablet {
+      margin-top: 20px;
+      padding-bottom: 20px;
+    }
+  }
+  &__price {
+    font-size: 24px;
+    margin-top: 30px;
+    @include tablet {
+      font-size: 20px;
+      margin-top: 20px;
+    }
+  }
+  &__btn-prev {
+    margin-top: 30px;
+    @include tablet {
+      margin-top: 20px;
+    }
+  }
+  &__slider {
+    width: 50%;
+    flex-shrink: 0;
+    @include laptop-min {
+      width: auto;
+      margin: 0 -15px;
+    }
+    @include tablet {
+      margin: 0 -10px;
+    }
+    .swiper-wrapper {
+      @media (min-width: 1026px) {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+  }
+  &__slide {
+    width: 100%;
+    aspect-ratio: 1/0.76;
+    overflow: hidden;
+    @include laptop-min {
+      width: 455px !important;
+      max-width: 100%;
+    }
+    @include tablet-min {
+      width: 355px !important;
+    }
+    @include hover {
+      img {
+        transform: scale(1.08);
+      }
+    }
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s linear;
+    }
+  }
+}

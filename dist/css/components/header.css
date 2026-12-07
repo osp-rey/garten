@@ -1,0 +1,213 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 100;
+}
+
+.header__top {
+  padding: 15px 0px;
+  border-bottom: 1px solid rgba(161, 159, 154, 0.2);
+}
+
+.header__top-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.header__text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.header__text::before {
+  display: block;
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--primary);
+}
+
+.header__main {
+  padding: 15px 0px;
+}
+
+.header__row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 30px;
+}
+
+.header__main-start {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.header__burger-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.header__burger-btn i {
+  font-size: 5px;
+  color: var(--secondary);
+  flex-shrink: 0;
+}
+
+.header__address {
+  font-size: 15px;
+}
+
+.header__logo {
+  display: block;
+  width: 200px;
+  margin: 0 auto;
+}
+
+.header__logo img {
+  display: block;
+  width: 100%;
+}
+
+.header__contacts {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 50px;
+}
+
+.header__tel {
+  font-weight: 500;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.header__btn {
+  padding: 16px 36px !important;
+  flex-shrink: 0;
+}
+
+.header__mob {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.header__mob-tel {
+  display: block;
+  color: var(--primary);
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.header__mob-tel i {
+  display: block;
+}
+
+@media (min-width: 1026px) {
+  .header__mob {
+    display: none;
+  }
+}
+
+@media (max-width: 1679px) {
+  .header__main-start {
+    gap: 30px;
+  }
+
+  .header__contacts {
+    gap: 30px;
+  }
+
+  .header__tel {
+    font-size: 18px;
+  }
+
+  .header__btn {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1539px) {
+  .header__contacts {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1365px) {
+  .header__logo {
+    width: 160px;
+  }
+
+  .header__btn {
+    display: none;
+  }
+}
+
+@media (max-width: 1025px) {
+  .header__top {
+    display: none;
+  }
+
+  .header__address {
+    display: none;
+  }
+
+  .header__contacts {
+    display: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .header__burger-btn {
+    font-size: 13px;
+  }
+
+  .header__logo {
+    width: 120px;
+  }
+}
+
+@media (any-hover: hover) {
+  .header__burger-btn:hover {
+    color: var(--secondary);
+  }
+
+  .header__tel:hover {
+    color: var(--secondary);
+  }
+
+  .header__mob-tel:hover {
+    color: var(--secondary);
+  }
+}
+
+@media (hover: none) {
+  .header__burger-btn:active {
+    color: var(--secondary);
+  }
+
+  .header__tel:active {
+    color: var(--secondary);
+  }
+
+  .header__mob-tel:active {
+    color: var(--secondary);
+  }
+}

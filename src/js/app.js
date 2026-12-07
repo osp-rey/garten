@@ -5,6 +5,7 @@ import inputmask from "./functions/inputmask.js";
 import map from "./functions/maps.js";
 import mediaAdaptive from "./functions/mediaAdaptive.js";
 import more from "./functions/more.js";
+import offsetHead from "./functions/offsetHead.js";
 import sliders from "./functions/sliders.js";
 import spoller from "./functions/spollers.js";
 import tab from "./functions/tab.js";
@@ -20,6 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
   tab();
   sliders();
   more();
+  offsetHead();
 
   Fancybox.bind("[data-fancybox]", {
     closeButton: false,
@@ -39,7 +41,8 @@ document.addEventListener("DOMContentLoaded", () => {
     },
   });
 
-  // Fancybox.show([{ type: "inline", src: "#modal-feedback" }], {
-  //   closeButton: false,
-  // });
+  Fancybox.bind('[data-fancybox][href="#modal-brone"]', {
+    closeButton: false,
+    mainClass: "fancybox-right",
+  });
 });

@@ -5,7 +5,7 @@
         <i class="icon-close"></i>
       </div>
       <form action="#" class="modal__form">
-        <div style="display: none;"></div>
+        <div style="display: none"></div>
         <div class="form-grid">
           <div class="form-control">
             <input type="text" placeholder="Ваше имя" class="input" />
@@ -17,9 +17,7 @@
         <div class="form-control">
           <div class="check-wrap">
             <span class="wpcf7-form-control-wrap">
-              <span
-                class="wpcf7-form-control wpcf7-acceptance wpcf7-not-valid"
-              >
+              <span class="wpcf7-form-control wpcf7-acceptance wpcf7-not-valid">
                 <span class="wpcf7-list-item">
                   <label>
                     <input type="checkbox" />
@@ -43,6 +41,69 @@
         </div>
         <button class="btn-s" type="submit">Отправить</button>
       </form>
+    </div>
+  </div>
+
+  <div class="modal-r" id="modal-brone">
+    <div class="modal-r__body">
+      <div class="modal-r__close" data-fancybox-close>
+        <i class="icon-close"></i>
+      </div>
+      <div class="modal-r__head">
+        <div class="modal-r__title s-title">Забронировать столик</div>
+        <div class="content-box modal-r__content">
+          <p>Оставьте контакты, и мы свяжемся с вами для подтверждения брони</p>
+        </div>
+      </div>
+      <form class="modal-r__form">
+        <div class="form-grid">
+          <div class="form-control">
+            <input type="text" placeholder="Иван" class="input" />
+          </div>
+          <div class="form-control">
+            <input type="tel" placeholder="+7 (___) ___-__-__" class="input" />
+          </div>
+          <div class="form-control">
+            <input type="text" placeholder="Удобное время" class="input" />
+          </div>
+          <div class="form-control">
+            <input type="number" placeholder="Кол-во гостей" class="input" />
+          </div>
+          <div class="form-control">
+            <div class="check-wrap">
+              <span class="wpcf7-form-control-wrap">
+                <span
+                  class="wpcf7-form-control wpcf7-acceptance wpcf7-not-valid"
+                >
+                  <span class="wpcf7-list-item">
+                    <label>
+                      <input type="checkbox" />
+                      <span class="wpcf7-list-item-label">
+                        <span>
+                          Я соглашаюсь с
+                          <a href="/personal-data/" target="_blank">
+                            Правилами обработки персональных данных
+                          </a>
+                          и
+                          <a href="/privacy-policy/">
+                            Политикой конфиденциальности
+                          </a>
+                        </span>
+                      </span>
+                    </label>
+                  </span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <button class="btn-s" type="submit">Забронировать столик</button>
+        </div>
+      </form>
+      <div class="modal-r__bottom">
+        <div class="modal-r__bottom-inside">
+          <img src="@img/logo-dawn.svg" alt="logo" class="modal-r__logo">
+        </div>
+      </div>
     </div>
   </div>
 </aside>

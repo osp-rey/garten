@@ -1,0 +1,76 @@
+.social {
+  flex-shrink: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.social-item {
+  --color: var(--primary);
+  --color-h: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  color: var(--color);
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.social-c {
+  display: flex;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.social-c-item {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --border-h: var(--secondary);
+  --background-h: var(--secondary);
+  --color-h: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  color: var(--color);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  font-size: 28px;
+  transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+@media (max-width: 767px) {
+  .social-c-item {
+    width: 62px;
+    height: 62px;
+    font-size: 25px;
+  }
+}
+
+@media (any-hover: hover) {
+  .social-item:hover {
+    color: var(--color-h);
+  }
+
+  .social-c-item:hover {
+    border-color: var(--border-h);
+    background-color: var(--background-h);
+    color: var(--color-h);
+  }
+}
+
+@media (hover: none) {
+  .social-item:active {
+    color: var(--color-h);
+  }
+
+  .social-c-item:active {
+    border-color: var(--border-h);
+    background-color: var(--background-h);
+    color: var(--color-h);
+  }
+}

@@ -1,0 +1,88 @@
+.s-chef {
+  overflow: hidden;
+}
+
+.s-chef .container {
+  position: relative;
+  z-index: 1;
+}
+
+.s-chef__decor {
+  position: absolute;
+  pointer-events: none;
+  display: block;
+  width: 815px;
+  top: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.s-chef__wrap {
+  display: flex;
+  align-items: flex-end;
+  gap: 100px;
+}
+
+.s-chef__img {
+  display: block;
+  width: 545px;
+  flex-shrink: 0;
+  border-radius: var(--radius-rt-big);
+}
+
+.s-chef__main {
+  flex: 0 1 800px;
+}
+
+.s-chef__content {
+  margin-top: 70px;
+}
+
+@media (max-width: 1365px) {
+  .s-chef__decor {
+    width: 600px;
+  }
+
+  .s-chef__wrap {
+    gap: 60px;
+  }
+
+  .s-chef__img {
+    width: 460px;
+  }
+
+  .s-chef__content {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-chef__wrap {
+    gap: 40px;
+  }
+
+  .s-chef__img {
+    width: 350px;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-chef__decor {
+    width: 320px;
+    right: -100px;
+  }
+
+  .s-chef__wrap {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .s-chef__img {
+    width: 550px;
+    margin: 0 auto;
+  }
+
+  .s-chef__main {
+    flex: auto;
+  }
+}

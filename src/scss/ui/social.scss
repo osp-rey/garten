@@ -1,5 +1,5 @@
-@use '../base/templates' as *;
-@use '../base/media' as *;
+@use "../base/templates" as *;
+@use "../base/media" as *;
 
 .social {
   flex-shrink: 0;
@@ -17,13 +17,48 @@
 
   color: var(--color);
   font-size: 22px;
-  transition: color .3s ease;
+  transition: color 0.3s ease;
   @include hover {
     color: var(--color-h);
   }
 }
 
 .social-c {
+  display: flex;
+  gap: 15px;
+  flex-shrink: 0;
 }
 .social-c-item {
+  --border: var(--primary);
+  --background: var(--primary);
+  --color: white;
+  --border-h: var(--secondary);
+  --background-h: var(--secondary);
+  --color-h: white;
+
+  @include flex-center;
+  border: 1px solid var(--border);
+  background-color: var(--background);
+  color: var(--color);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+
+  font-size: 28px;
+
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+
+  @include tablet {
+    width: 62px;
+    height: 62px;
+    font-size: 25px;
+  }
+  @include hover {
+    border-color: var(--border-h);
+    background-color: var(--background-h);
+    color: var(--color-h);
+  }
 }

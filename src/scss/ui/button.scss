@@ -12,7 +12,7 @@
   --radius-h: 0px;
 
   --color-icon: white;
-  --colr-icon-h: white;
+  --color-icon-h: white;
 
   @include flex-center;
   width: fit-content;
@@ -48,7 +48,7 @@
     border-radius: var(--radius-h);
 
     i {
-      color: var(--colr-icon-h);
+      color: var(--color-icon-h);
     }
   }
 
@@ -62,7 +62,7 @@
     --radius: var(--radius-rt);
 
     --color-icon: var(--black);
-    --colr-icon-h: white;
+    --color-icon-h: white;
   }
   &._outline {
     --border: var(--primary);
@@ -73,7 +73,7 @@
     --color-h: var(--black);
 
     --color-icon: var(--secondary);
-    --colr-icon-h: var(--secondary);
+    --color-icon-h: var(--secondary);
   }
 
   &._rect {
@@ -82,6 +82,7 @@
 
   i {
     color: var(--color-icon);
+    font-size: 15px;
   }
 
   &._active {
@@ -91,7 +92,7 @@
     border-radius: var(--radius-h);
 
     i {
-      color: var(--colr-icon-h);
+      color: var(--color-icon-h);
     }
   }
 }

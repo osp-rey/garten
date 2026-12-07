@@ -1,0 +1,31 @@
+._rt {
+  border-radius: var(--radius-rt);
+}
+
+._rb {
+  border-radius: var(--radius-rb);
+}
+
+._lt {
+  border-radius: var(--radius-lt);
+}
+
+._lb {
+  border-radius: var(--radius-lb);
+}
+
+._rt-big {
+  border-radius: var(--radius-rt-big);
+}
+
+._rb-big {
+  border-radius: var(--radius-rb-big);
+}
+
+._lt-big {
+  border-radius: var(--radius-lt-big);
+}
+
+._lb-big {
+  border-radius: var(--radius-lb-big);
+}

@@ -96,6 +96,12 @@
   z-index: 1;
 }
 
+@media (min-width: 1200px) {
+  .slider-nav._lap-middle {
+    display: none !important;
+  }
+}
+
 @media (max-width: 1365px) {
   .slider-pagination {
     gap: 15px;

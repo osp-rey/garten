@@ -4,10 +4,19 @@
 .lang-toggle {
   display: flex;
   flex-shrink: 0;
+
+  &._white {
+    .lang-toggle-item {
+      --color: rgba(255, 255, 255, 0.5);
+      --color-separator: rgba(255, 255, 255, 0.2);
+      --color-h: white;
+    }
+  }
 }
 .lang-toggle-item {
   --color: rgba(42, 42, 42, 0.5);
   --color-h: var(--black);
+  --color-separator: rgba(42, 42, 42, 0.2);
   --offset: 10px;
 
   padding: 0 var(--offset);
@@ -19,7 +28,7 @@
   text-transform: uppercase;
   user-select: none;
 
-  transition: color .3s ease;
+  transition: color 0.3s ease;
   @include tablet-min {
     --offset: 5px;
     font-size: 13px;
@@ -33,7 +42,7 @@
   }
 
   &:not(:last-child) {
-    border-right: 1px solid rgba(42, 42, 42, 0.2);
+    border-right: 1px solid var(--color-separator);
   }
   &:first-child {
     padding-left: 0;

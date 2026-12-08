@@ -12,6 +12,12 @@
   @include laptop-min {
     margin-top: 25px;
   }
+
+  &._lap-middle {
+    @media (min-width: 1200px) {
+      display: none !important;
+    }
+  }
 }
 .slider-arrows {
   display: flex;

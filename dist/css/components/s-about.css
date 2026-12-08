@@ -1,0 +1,30 @@
+.s-about {
+  position: relative;
+  z-index: 1;
+}
+
+.s-about__decor-bg {
+  position: absolute;
+  top: -270px;
+  right: 0;
+  width: 840px;
+  pointer-events: none;
+}
+
+.s-about__wrap {
+  padding: 0 var(--offset-side);
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.s-about__img {
+  display: block;
+  width: 100%;
+}
+
+@media (max-width: 575px) {
+  .s-about__decor-bg {
+    width: 195px;
+    top: -50px;
+  }
+}

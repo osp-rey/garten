@@ -1,0 +1,69 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.card-event {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  @include tablet {
+    gap: 20px;
+  }
+  &__gallery {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1/0.75;
+
+    @include hover {
+      img {
+        transform: scale(1.08);
+      }
+    }
+
+    img {
+      position: absolute;
+      display: block;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      object-fit: cover;
+
+      transition: transform 0.3s linear;
+    }
+  }
+  &__btn {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    gap: 20px;
+
+    font-size: 20px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    transition: color 0.3s ease;
+
+    @include laptop-middle {
+      font-size: 18px;
+    }
+    @include tablet {
+      font-size: 16px;
+    }
+    @include hover {
+      color: var(--secondary);
+      i {
+        transform: rotate(45deg);
+      }
+    }
+
+    i {
+      flex-shrink: 0;
+      color: var(--secondary);
+      font-size: 16px;
+
+      transition: transform 0.3s ease;
+    }
+  }
+}

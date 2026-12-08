@@ -11,8 +11,8 @@
   --radius: var(--radius-rt);
   --radius-h: 0px;
 
-  --color-icon: white;
-  --color-icon-h: white;
+  --color-icon: var(--secondary);
+  --color-icon-h: var(--secondary);
 
   @include flex-center;
   width: fit-content;
@@ -34,7 +34,8 @@
     background-color 0.3s ease,
     color 0.3s ease,
     border-color 0.3s ease,
-    border-radius 0.3s ease;
+    border-radius 0.3s ease,
+    opacity 0.3s ease;
 
   @include laptop-min {
     font-size: 16px;
@@ -49,7 +50,13 @@
 
     i {
       color: var(--color-icon-h);
+      transform: rotate(45deg);
     }
+  }
+
+  &[disabled] {
+    opacity: 0.5;
+    pointer-events: none;
   }
 
   &._pearl {
@@ -75,6 +82,19 @@
     --color-icon: var(--secondary);
     --color-icon-h: var(--secondary);
   }
+  &._outline-white-blur {
+    --border: white;
+    --background: rgba(255, 255, 255, 0.05);
+    --color: white;
+    --border-h: white;
+    --background-h: rgba(255, 255, 255, 0.05);
+    --color-h: white;
+
+    --color-icon: var(--secondary);
+    --color-icon-h: var(--secondary);
+
+    backdrop-filter: blur(6px);
+  }
 
   &._rect {
     --radius: 0px;
@@ -83,6 +103,8 @@
   i {
     color: var(--color-icon);
     font-size: 15px;
+
+    transition: transform 0.3s ease;
   }
 
   &._active {

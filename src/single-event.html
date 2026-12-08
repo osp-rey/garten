@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  @@include("components/head.html")
+</head>
+<body class="body">
+
+  @@include("components/header.html")
+  @@include("components/burger.html")
+  @@include("components/modals.html")
+  
+  <main>
+    @@include("components/s-event.html")
+    @@include("components/s-anchors-event.html")
+    @@include("components/s-program.html")
+    @@include("components/s-addition.html")
+    @@include("components/s-gallery.html", {"title": "Атмосфера ресторана"})
+    <section class="sect-p bg-pampas s-reserve" id="s-reserve">
+      <div class="container">
+        <div class="s-reserve__wrap">
+          <div class="s-reserve__gallery">
+            <img src="@img/reserve.jpg" alt="image" />
+          </div>
+          <div class="s-reserve__body">
+            <div class="s-reserve__form-wrap">
+              <div class="s-reserve__head">
+                <h2 class="s-title">Рассчитать стоимость корпоратива в гартен</h2>
+                <p class="s-reserve__content">
+                  Оставьте контакты, и мы свяжемся с вами для подтверждения брони
+                </p>
+              </div>
+              <form action="#" class="s-reserve__form">
+                <div class="form-grid">
+                  <div class="form-control">
+                    <input type="text" placeholder="Ваше имя" class="input" />
+                  </div>
+                  <div class="form-control">
+                    <input
+                      type="tel"
+                      placeholder="+7 (___) ___-__-__"
+                      class="input"
+                    />
+                  </div>
+                  <div class="form-control">
+                    <input type="text" placeholder="Дата бронирования" class="input" />
+                  </div>
+                  <div class="form-control">
+                    <input type="text" placeholder="Удобное время" class="input" />
+                  </div>
+                  <div class="form-control">
+                    <input
+                      type="number"
+                      placeholder="Кол-во гостей"
+                      class="input"
+                    />
+                  </div>
+                  <div class="form-control">
+                    <input
+                      type="text"
+                      placeholder="Ваши пожелания к бронированию"
+                      class="input"
+                    />
+                  </div>
+                </div>
+                <div class="form-bottom">
+                  <div class="check-wrap">
+                    <span class="wpcf7-form-control-wrap">
+                      <span
+                        class="wpcf7-form-control wpcf7-acceptance wpcf7-not-valid"
+                      >
+                        <span class="wpcf7-list-item">
+                          <label>
+                            <input type="checkbox" />
+                            <span class="wpcf7-list-item-label">
+                              <span>
+                                Я соглашаюсь с
+                                <a href="/personal-data/" target="_blank">
+                                  Правилами обработки персональных данных
+                                </a>
+                                и
+                                <a href="/privacy-policy/">
+                                  Политикой конфиденциальности
+                                </a>
+                              </span>
+                            </span>
+                          </label>
+                        </span>
+                      </span>
+                    </span>
+                  </div>
+                  <button class="btn-s">Забронировать столик</button>
+                </div>
+              </form>
+            </div>
+            <div class="s-reserve__logo-wrap">
+              <picture>
+                <source srcset="@img/logo-dawn.svg" media="(max-width: 767px)">
+                <img src="@img/logo-dawn-rotate.svg" alt="logo">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    @@include("components/s-menu.html")
+    @@include("components/s-adv.html")
+    @@include("components/s-poster.html")
+    @@include("components/s-brone.html")
+    @@include("components/s-contacts.html")
+  </main>
+
+  @@include("components/footer.html")
+  
+  <script src="./js/app.js?ver=@@versions.js"></script>
+</body>
+</html>

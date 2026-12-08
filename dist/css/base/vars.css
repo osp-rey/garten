@@ -16,18 +16,18 @@
   --radius-rb-big: 0px 0px 70px 0px;
   --radius-lt-big: 70px 0px 0px 0px;
   --radius-lb-big: 0px 0px 0px 70px;
-  --offset-left: 140px;
+  --offset-side: 140px;
 }
 
 @media (max-width: 1539px) {
   :root {
-    --offset-left: 80px;
+    --offset-side: 80px;
   }
 }
 
 @media (max-width: 1365px) {
   :root {
-    --offset-left: 50px;
+    --offset-side: 50px;
     --radius-rt-big: 0px 55px 0px 0px;
     --radius-rb-big: 0px 0px 55px 0px;
     --radius-lt-big: 55px 0px 0px 0px;
@@ -37,7 +37,7 @@
 
 @media (max-width: 1025px) {
   :root {
-    --offset-left: 0px;
+    --offset-side: 0px;
     --radius-rt-big: 0px 40px 0px 0px;
     --radius-rb-big: 0px 0px 40px 0px;
     --radius-lt-big: 40px 0px 0px 0px;

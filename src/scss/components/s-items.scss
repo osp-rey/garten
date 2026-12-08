@@ -1,0 +1,67 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-items {
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    @include laptop-min {
+      grid-template-columns: 1fr;
+    }
+  }
+  &__item {
+    position: relative;
+    display: flex;
+    align-items: end;
+    min-height: 600px;
+    padding: 80px;
+    overflow: hidden;
+    z-index: 1;
+
+    @include desktop {
+      padding: 50px;
+      min-height: 500px;
+    }
+    @include laptop-middle {
+      padding: 30px;
+    }
+    @include laptop-min {
+      min-height: 350px;
+    }
+    @include tablet {
+      padding: 20px 10px;
+    }
+    @include tablet-min {
+      min-height: 245px;
+      .btn-s {
+        width: 100%;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+    }
+
+    @include hover {
+      .s-items__item-img {
+        transform: scale(1.08);
+      }
+    }
+
+    @media (min-width: 1026px) {
+      &:nth-child(even) {
+        align-items: start;
+      }
+    }
+  }
+  &__item-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: -1;
+
+    transition: transform 0.3s linear;
+  }
+}

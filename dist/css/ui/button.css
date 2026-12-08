@@ -7,8 +7,8 @@
   --color-h: white;
   --radius: var(--radius-rt);
   --radius-h: 0px;
-  --color-icon: white;
-  --color-icon-h: white;
+  --color-icon: var(--secondary);
+  --color-icon-h: var(--secondary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -25,7 +25,12 @@
   font-size: 18px;
   color: var(--color);
   width: fit-content;
-  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, border-radius 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, border-radius 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-s[disabled] {
+  opacity: 0.5;
+  pointer-events: none;
 }
 
 .btn-s._pearl {
@@ -51,6 +56,18 @@
   --color-icon-h: var(--secondary);
 }
 
+.btn-s._outline-white-blur {
+  --border: white;
+  --background: rgba(255, 255, 255, 0.05);
+  --color: white;
+  --border-h: white;
+  --background-h: rgba(255, 255, 255, 0.05);
+  --color-h: white;
+  --color-icon: var(--secondary);
+  --color-icon-h: var(--secondary);
+  backdrop-filter: blur(6px);
+}
+
 .btn-s._rect {
   --radius: 0px;
 }
@@ -58,6 +75,7 @@
 .btn-s i {
   color: var(--color-icon);
   font-size: 15px;
+  transition: transform 0.3s ease;
 }
 
 .btn-s._active {
@@ -88,6 +106,7 @@
 
   .btn-s:hover i {
     color: var(--color-icon-h);
+    transform: rotate(45deg);
   }
 }
 
@@ -101,5 +120,6 @@
 
   .btn-s:active i {
     color: var(--color-icon-h);
+    transform: rotate(45deg);
   }
 }

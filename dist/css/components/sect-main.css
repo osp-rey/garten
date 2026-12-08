@@ -1,0 +1,30 @@
+.sect-main {
+  padding: 60px 0px 100px 0px;
+  background-color: var(--pampas);
+}
+
+.sect-main + .sect-p.bg-pampas {
+  padding-top: 0 !important;
+}
+
+.sect-main .breadcrumbs {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 1365px) {
+  .sect-main {
+    padding: 50px 0px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .sect-main {
+    padding: 40px 0px;
+  }
+}
+
+@media (max-width: 1025px) {
+  .sect-main {
+    padding: 30px 0px;
+  }
+}

@@ -23,15 +23,34 @@
 @use "./ui/form";
 @use "./ui/radius";
 @use "./ui/slider";
+@use "./ui/video-bg";
+@use "./ui/card-event";
+@use "./ui/card-i";
 
 @use "./components/header";
 @use "./components/burger";
 @use "./components/modal";
 
+@use "./components/sect-main";
 @use "./components/s-menu";
 @use "./components/s-brone";
 @use "./components/s-chef";
 @use "./components/s-gallery";
 @use "./components/s-product";
+@use "./components/s-hero";
+@use "./components/s-about";
+@use "./components/s-reserve";
+@use "./components/s-events";
+@use "./components/s-items";
+@use "./components/s-poster";
+@use "./components/s-contacts";
+@use "./components/s-bann";
+@use "./components/s-anchors";
+@use "./components/s-adv";
+@use "./components/s-location";
+@use "./components/s-event";
+@use "./components/s-program";
+@use "./components/s-addition";
+@use "./components/s-archive";
 
 @use "./components/footer";

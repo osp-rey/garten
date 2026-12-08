@@ -1,14 +1,20 @@
+import anchors from "./functions/anchors.js";
 import burger from "./functions/burger.js";
 import buttonsNote from "./functions/buttonsNote.js";
 import changeModalTitle from "./functions/changeModalTitle.js";
+import headerScroll from "./functions/headerScroll.js";
+import heroSect from "./functions/heroSect.js";
 import inputmask from "./functions/inputmask.js";
 import map from "./functions/maps.js";
 import mediaAdaptive from "./functions/mediaAdaptive.js";
 import more from "./functions/more.js";
+import moreMenu from "./functions/moreMenu.js";
 import offsetHead from "./functions/offsetHead.js";
+import programToggle from "./functions/programToggle.js";
 import sliders from "./functions/sliders.js";
 import spoller from "./functions/spollers.js";
 import tab from "./functions/tab.js";
+import videoBg from "./functions/videoBg.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   burger();
@@ -22,6 +28,12 @@ document.addEventListener("DOMContentLoaded", () => {
   sliders();
   more();
   offsetHead();
+  heroSect();
+  videoBg();
+  headerScroll();
+  moreMenu();
+  anchors();
+  programToggle();
 
   Fancybox.bind("[data-fancybox]", {
     closeButton: false,

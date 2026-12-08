@@ -1,0 +1,84 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-poster {
+  position: relative;
+  z-index: 1;
+  &__decor-bg {
+    position: absolute;
+    top: 150px;
+    width: 565px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: -1;
+    @include laptop-min {
+      top: 0;
+      right: 0;
+      left: auto;
+      transform: translateX(0);
+      width: 250px;
+    }
+    @include tablet {
+      width: 195px;
+    }
+  }
+  &__wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    @include laptop-min {
+      flex-direction: column-reverse;
+    }
+  }
+  &__col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    flex: 0 1 1010px;
+    @include laptop-min {
+      flex: auto;
+    }
+
+    .card-i__gallery {
+      border-radius: var(--radius-rb-big);
+    }
+  }
+  &__btn {
+    @include laptop-min {
+      margin: 0 auto;
+    }
+    @include tablet-min {
+      width: 100%;
+    }
+  }
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 70px;
+
+    flex: 0 1 600px;
+
+    @include laptop {
+      gap: 50px;
+    }
+    @include laptop-min {
+      gap: 20px;
+      flex: auto;
+      width: 100%;
+      grid-template-columns: repeat(2, 1fr);
+
+      .card-i {
+        &:first-child {
+          .card-i__gallery {
+            border-radius: var(--radius-rb-big);
+          }
+        }
+      }
+    }
+    @include tablet-min {
+      grid-template-columns: 1fr;
+    }
+  }
+}

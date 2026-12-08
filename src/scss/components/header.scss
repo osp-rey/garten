@@ -7,6 +7,20 @@
   background-color: white;
   z-index: 100;
 
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease,
+    visibility 0.4s ease;
+
+  &._fixed {
+    position: fixed;
+    left: 0;
+    right: 0;
+  }
+  &._hide {
+    transform: translateY(-101%);
+  }
+
   &__top {
     padding: 15px 0px;
     border-bottom: 1px solid rgba(161, 159, 154, 0.2);
@@ -149,11 +163,64 @@
     display: block;
     color: var(--primary);
     font-size: 22px;
-    transition: color .3s ease;
+    transition: color 0.3s ease;
     @include hover {
       color: var(--secondary);
     }
 
+    i {
+      display: block;
+    }
+  }
+}
+
+.header-f {
+  position: absolute;
+  z-index: 100;
+  left: 0;
+  right: 0;
+  top: 0;
+  color: white;
+  padding: 40px 0px;
+
+  @include laptop {
+    padding: 25px 0px;
+  }
+  @include laptop-middle {
+    padding: 20px 0px;
+  }
+  @include tablet {
+    padding: 15px 0px;
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 50px;
+    @include desktop-big {
+      gap: 30px;
+    }
+    @include desktop {
+      gap: 20px;
+    }
+    @include laptop-min {
+      gap: 15px;
+      .header__tel {
+        display: none;
+      }
+    }
+  }
+  &__mob-tel {
+    display: block;
+    font-size: 20px;
+    transition: color 0.3s ease;
+    @include hover {
+      color: var(--secondary);
+    }
+    @media (min-width: 1026px) {
+      display: none;
+    }
     i {
       display: block;
     }

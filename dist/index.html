@@ -8,13 +8,13 @@
 <link rel="stylesheet" href="./files/swiper/swiper.min.css">
 <link rel="stylesheet" href="./files/fancybox/fancybox.min.css">
 <link rel="stylesheet" href="./files/icomoon/style.css">
-<link rel="stylesheet" href="./css/main.css?ver=mxd4heih" />
+<link rel="stylesheet" href="./css/main.css?ver=@@versions.css" />
 <title>Garten</title>
 
 </head>
 <body class="body">
 
-  <header class="header">
+  <header class="header _fixed _hide">
   <div class="header__top">
     <div class="container">
       <div class="header__top-wrap">
@@ -30,7 +30,7 @@
     <div class="container">
       <div class="header__row">
         <div class="header__main-start">
-          <div class="header__burger-btn" id="burger-open">
+          <div class="header__burger-btn" data-burger-open>
             <i class="icon-burger"></i>
             <span>МЕНЮ</span>
           </div>
@@ -66,6 +66,35 @@
     </div>
   </div>
 </header>
+
+<div class="header-f">
+  <div class="container">
+    <div class="header-f__wrap">
+      <div class="header__row">
+        <div class="header__main-start">
+          <div class="header__burger-btn" data-burger-open>
+            <i class="icon-burger"></i>
+            <span>МЕНЮ</span>
+          </div>
+          <div class="header__address">г. Калининград, ул. Пушкина, д. 7</div>
+        </div>
+        <a href="/" class="header__logo">
+          <img src="img/logo-white-h.svg" alt="logo" />
+        </a>
+        <div class="header-f__contacts">
+          <a href="tel:+78888888888" class="header__tel">+7 (888) 888-88-88</a>
+          <a href="tel:+78888888888" class="header-f__mob-tel">
+            <i class="icon-outline-tel"></i>
+          </a>
+          <div class="lang-toggle _white">
+            <div class="lang-toggle-item _active">RU</div>
+            <div class="lang-toggle-item">EN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
   <aside>
   <div class="burger-overlay" data-burger-close id="burger-overlay"></div>
@@ -242,790 +271,148 @@
 
   
   <main>
-    <section class="s-menu">
-  <div class="tabs">
-    <div class="s-menu__head">
-      <div class="container">
-        <div class="breadcrumbs">
-          <div class="aioseo-breadcrumbs">
-            <span class="aioseo-breadcrumb">
-              <a href="/" title="Главная">Главная</a>
-            </span>
-            <span class="aioseo-breadcrumb-separator">»</span>
-            <span class="aioseo-breadcrumb">Меню ресторана</span>
-          </div>
-        </div>
-        <h1 class="s-title">Меню ресторана</h1>
-        <div class="s-menu__head-wrap">
-          <div class="content-box s-menu__head-aacontent">
-            <p>
-              Для жителей и гостей Калининграда, которые ценят современную
-              кухню, сезонность, природу и атмосферу в городе, «Гартен» — это
-              ресторан о природе и вкусе, где город встречается с садом, а
-              каждый визит — это вкус, свет и сезон.
-            </p>
-          </div>
-          <div class="s-menu__head-buttons">
-            <a href="img/check-white.svg" download class="btn-s _outline">
-              <span>Скачать меню в PDF</span>
-              <i class="icon-download"></i>
-            </a>
-            <a href="img/check-white.svg" download class="btn-s _outline">
-              <span>Скачать карту бара в PDF</span>
-              <i class="icon-download"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="s-menu__nav">
-      <div class="container">
-        <div class="s-menu__nav-wrap tabs-nav">
-          <div class="btn-s _pearl _rect _active" data-tab-btn="tab-kitchen">
-            Кухня
-          </div>
-          <div class="btn-s _pearl _rect" data-tab-btn="tab-bar">Бар</div>
-        </div>
-      </div>
-    </div>
-    <div class="tabs-content s-menu__main _bottom-line">
-      <div class="_active _show" data-tab="tab-kitchen">
-        <div class="tabs">
-          <div class="s-nav-wrap s-menu__main-nav">
-            <div class="container">
-              <div class="swiper s-nav tabs-nav">
-                <div class="swiper-wrapper">
-                  <div
-                    class="swiper-slide s-nav-btn _active"
-                    data-tab-btn="tab-0"
-                  >
-                    Популярные блюда
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
-                    Салаты
-                  </div>
-                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
-                    Холодные Закуски
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="container tabs-content">
-            <div class="container-more _active _show" data-count-show="6" data-tab="tab-0">
-              <div class="s-menu__grid">
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">2 050 ₽</div>
-                    <div class="card-product__title">
-                      Томатный буйабес с морепродуктами
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 250 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">2 050 ₽</div>
-                    <div class="card-product__title">
-                      Томатный буйабес с морепродуктами
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 250 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">2 050 ₽</div>
-                    <div class="card-product__title">
-                      Томатный буйабес с морепродуктами
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 250 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-              </div>
-              <div class="btn-s s-menu__btn-more _pearl" data-more-btn>Показать ещё</div>
-            </div>
-            <div class="container-more" data-count-show="6" data-tab="tab-1">
-              <div class="s-menu__grid">
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">2 050 ₽</div>
-                    <div class="card-product__title">
-                      Томатный буйабес с морепродуктами
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 250 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-              </div>
-              <div class="btn-s s-menu__btn-more _pearl" data-more-btn>Показать ещё</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div data-tab="tab-bar">
-        <div class="tabs">
-          <div class="container tabs-content">
-            <div class="container-more _active _show" data-count-show="6" data-tab="tab-0">
-              <div class="s-menu__grid">
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 700 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">2 050 ₽</div>
-                    <div class="card-product__title">
-                      Томатный буйабес с морепродуктами
-                    </div>
-                  </a>
-                </div>
-                <div data-more-item>
-                  <a href="#" class="card-product">
-                    <div class="card-product__gallery">
-                      <img
-                        src="img/product.jpg"
-                        alt="image"
-                        class="card-product__img"
-                      />
-                    </div>
-                    <div class="card-product__info">
-                      <ul class="list card-product__info-list">
-                        <li>240 гр</li>
-                        <li>721 ккал</li>
-                      </ul>
-                      <ul class="list card-product__info-list">
-                        <li>
-                          <span>Белки</span>
-                          33 г
-                        </li>
-                        <li>
-                          <span>Жиры</span>
-                          36 г
-                        </li>
-                        <li>
-                          <span>Углеводы</span>
-                          63 г
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="card-product__price">1 250 ₽</div>
-                    <div class="card-product__title">
-                      Салат с томатами и бурратой
-                    </div>
-                  </a>
-                </div>
-              </div>
-              <div class="btn-s s-menu__btn-more _pearl" data-more-btn>Показать ещё</div>
-            </div>
-          </div>
+    <section class="s-hero" id="s-hero">
+  <div class="video-bg">
+    <picture>
+      <img src="img/hero-bg.jpg" alt="background">
+    </picture>
+    <video data-src="./files/video.mp4" playsinline autoplay muted loop></video>
+  </div>
+  <div class="s-hero__plug"></div>
+  <div class="s-hero__main">
+    <div class="container">
+      <div class="s-hero__body">
+        <h1 class="s-title s-hero__title _main">
+          ресторан о природе
+          <br />
+          и вкусе в ритме города
+        </h1>
+        <div class="s-hero__buttons">
+          <a href="#" class="btn-s _outline-white-blur">
+            <span>Меню ресторана</span>
+          </a>
+          <a href="#modal-brone" data-fancybox class="btn-s _outline-white-blur">
+            <span>Забронировать столик</span>
+            <i class="icon-arrow-rotate"></i>
+          </a>
         </div>
       </div>
     </div>
   </div>
-</section>
-  
-    <div class="sect-p bg-pampas s-brone">
-  <div class="container">
-    <div class="s-brone__wrap">
-      <div class="s-brone__body">
-        <div class="s-brone__body-container">
-          <img
-            src="img/brone-decor.png"
-            alt="decor"
-            class="s-brone__body-decor"
-          />
-          <h2 class="s-title">Забронировать столик</h2>
-          <div class="s-brone__items">
-            <div class="s-brone__item">
-              <div class="s-brone__item-text">
-                Для брони столика оставьте заявку
-              </div>
-              <a href="#modal-brone" data-fancybox class="btn-s">
-                Забронировать столик
-              </a>
-            </div>
-            <div class="s-brone__item">
-              <div class="s-brone__item-text">
-                Или напишите в один из наших мессенджеров
-              </div>
-              <div class="social-c">
-                <a
-                  href="#"
-                  target="_blank"
-                  rel="nofollow"
-                  class="social-c-item _max"
-                >
-                  <i class="icon-max"></i>
-                </a>
-                <a
-                  href="#"
-                  target="_blank"
-                  rel="nofollow"
-                  class="social-c-item _tg"
-                >
-                  <i class="icon-tg"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="s-brone__gallery">
-        <img src="img/brone.jpg" alt="image" />
-      </div>
-    </div>
-  </div>
-</div>
-
-    <section class="s-chef sect-p bg-pampas">
-  <div class="container">
-    <img src="img/bg-peoples.png" alt="background" class="s-chef__decor" />
-    <div class="s-chef__wrap">
-      <img src="img/chef.jpg" alt="image" class="s-chef__img" />
-      <div class="s-chef__main">
-        <h2 class="s-title s-chef__title">О шеф-поваре</h2>
-        <div class="content-box s-chef__content">
-          <p>
-            Прежде всего, убеждённость некоторых оппонентов однозначно
-            определяет каждого участника как способного принимать собственные
-            решения касаемо распределения внутренних резервов и ресурсов.
-            Современные технологии достигли такого уровня, что внедрение
-            современных методик позволяет оценить значение стандартных подходов.
-          </p>
-          <p>
-            Каждый из нас понимает очевидную вещь: сплочённость команды
-            профессионалов является качественно новой ступенью прогресса
-            профессионального сообщества. Сложно сказать, почему действия
-            представителей оппозиции объединены в целые кластеры себе подобных.
-          </p>
-        </div>
-      </div>
+  <div class="s-hero__bottom">
+    <img src="img/mouse.svg" alt="icon" class="s-hero__icon" />
+    <div class="s-hero__adv">
+      <div class="s-hero__adv-item">50 посадочных мест</div>
+      <div class="s-hero__adv-item">Сезоннная кухня</div>
+      <div class="s-hero__adv-item">Средний чек от 1100 ₽</div>
     </div>
   </div>
 </section>
 
-    <section class="sect-p s-gallery bg-pampas">
+    <section class="sect-p bg-pampas s-about" id="s-about">
+  <img src="img/bg-peoples-r.png" alt="" class="s-about__decor-bg" />
   <div class="container">
     <div class="sect-head">
-      <h2 class="s-title">Атмосфера ресторана</h2>
+      <h2 class="s-title">О ресторане</h2>
+      <div class="sect-head__row">
+        <div class="content-box sect-head__content">
+          <p>
+            Каждый из нас понимает очевидную вещь: понимание сути
+            ресурсосберегающих технологий в значительной степени обусловливает
+            важность новых предложений. Задача организации, в особенности же
+            постоянный количественный рост и сфера нашей активности играет важную
+            роль в формировании позиций, занимаемых участниками в отношении
+            поставленных задач.
+          </p>
+          <p>
+            Предварительные выводы неутешительны: современная методология
+            разработки позволяет выполнить важные задания по разработке
+            своевременного выполнения сверхзадачи. Есть над чем задуматься:
+            реплицированные с зарубежных источников, современные исследования
+            неоднозначны и будут обнародованы.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="s-about__wrap">
+      <img src="img/widget.jpg" alt="image" class="s-about__img">
+    </div>
+  </div>
+</section>
+
+    <section class="s-adv sect-p bg-pampas" id="s-adv">
+  <div class="swiper s-adv__slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Своя парковка</span>
+        </div>
+        <div class="item-text">Своя, бесплатная рядом с рестораном</div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Живая музыка</span>
+        </div>
+        <div class="item-text">
+          По будням с 11:00 до 16:00 По выходным с 18:00 до 22:00 выступает
+          вокалист
+        </div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Своя кондитерская</span>
+        </div>
+        <div class="item-text">Готовим десерты в собственной кондитерской</div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Дресс-код</span>
+        </div>
+        <div class="item-text">Приветствуем аккуратный повседневный стиль</div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Своя парковка</span>
+        </div>
+        <div class="item-text">Своя, бесплатная рядом с рестораном</div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Живая музыка</span>
+        </div>
+        <div class="item-text">
+          По будням с 11:00 до 16:00 По выходным с 18:00 до 22:00 выступает
+          вокалист
+        </div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Своя кондитерская</span>
+        </div>
+        <div class="item-text">Готовим десерты в собственной кондитерской</div>
+      </div>
+      <div class="swiper-slide s-adv__slide">
+        <div class="item-head">
+          <img src="img/branch-icon.svg" alt="icon" class="item-icon" />
+          <span>Дресс-код</span>
+        </div>
+        <div class="item-text">Приветствуем аккуратный повседневный стиль</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p s-gallery bg-pampas" id="s-gallery">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Интерьер ресторана</h2>
     </div>
   </div>
   <img src="img/gallery.jpg" alt="image" class="s-gallery__img" />
@@ -1099,6 +486,1001 @@
   </div>
 </section>
 
+    <section class="s-menu" id="s-menu">
+  <div class="tabs">
+    <div class="s-menu__head">
+      <div class="container">
+        <h1 class="s-title">Меню ресторана</h1>
+        <div class="s-menu__head-wrap">
+          <div class="content-box s-menu__head-aacontent">
+            <p>
+              Для жителей и гостей Калининграда, которые ценят современную
+              кухню, сезонность, природу и атмосферу в городе, «Гартен» — это
+              ресторан о природе и вкусе, где город встречается с садом, а
+              каждый визит — это вкус, свет и сезон.
+            </p>
+          </div>
+          <div class="s-menu__head-buttons">
+            <a href="img/check-white.svg" download class="btn-s _outline">
+              <span>Скачать меню в PDF</span>
+              <i class="icon-download"></i>
+            </a>
+            <a href="img/check-white.svg" download class="btn-s _outline">
+              <span>Скачать карту бара в PDF</span>
+              <i class="icon-download"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="s-menu__nav">
+      <div class="container">
+        <div class="s-menu__nav-wrap tabs-nav">
+          <div class="btn-s _pearl _rect _active" data-tab-btn="tab-kitchen">
+            Кухня
+          </div>
+          <div class="btn-s _pearl _rect" data-tab-btn="tab-bar">Бар</div>
+        </div>
+      </div>
+    </div>
+    <div class="tabs-content s-menu__main _bottom-line _now">
+      <div class="_active _show" data-tab="tab-kitchen">
+        <div class="tabs">
+          <div class="s-nav-wrap s-menu__main-nav">
+            <div class="container">
+              <div class="swiper s-nav tabs-nav">
+                <div class="swiper-wrapper">
+                  <div
+                    class="swiper-slide s-nav-btn _active"
+                    data-tab-btn="tab-0"
+                  >
+                    Популярные блюда
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-1">
+                    Салаты
+                  </div>
+                  <div class="swiper-slide s-nav-btn" data-tab-btn="tab-0">
+                    Холодные Закуски
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container tabs-content">
+            <div class="container-more-menu _active _show" data-count-show="6" data-tab="tab-0">
+              <div class="s-menu__grid">
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">2 050 ₽</div>
+                    <div class="card-product__title">
+                      Томатный буйабес с морепродуктами
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 250 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">2 050 ₽</div>
+                    <div class="card-product__title">
+                      Томатный буйабес с морепродуктами
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 250 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">2 050 ₽</div>
+                    <div class="card-product__title">
+                      Томатный буйабес с морепродуктами
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 250 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="btn-s s-menu__btn-more _pearl" data-more-btn-menu>Показать ещё</div>
+            </div>
+            <div class="container-more-menu" data-count-show="6" data-tab="tab-1">
+              <div class="s-menu__grid">
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">2 050 ₽</div>
+                    <div class="card-product__title">
+                      Томатный буйабес с морепродуктами
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 250 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="btn-s s-menu__btn-more _pearl" data-more-btn-menu>Показать ещё</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-tab="tab-bar">
+        <div class="tabs">
+          <div class="container tabs-content">
+            <div class="container-more-menu _active _show" data-count-show="6" data-tab="tab-0">
+              <div class="s-menu__grid">
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 700 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">2 050 ₽</div>
+                    <div class="card-product__title">
+                      Томатный буйабес с морепродуктами
+                    </div>
+                  </a>
+                </div>
+                <div data-more-item-menu>
+                  <a href="#" class="card-product">
+                    <div class="card-product__gallery">
+                      <img
+                        src="img/product.jpg"
+                        alt="image"
+                        class="card-product__img"
+                      />
+                    </div>
+                    <div class="card-product__info">
+                      <ul class="list card-product__info-list">
+                        <li>240 гр</li>
+                        <li>721 ккал</li>
+                      </ul>
+                      <ul class="list card-product__info-list">
+                        <li>
+                          <span>Белки</span>
+                          33 г
+                        </li>
+                        <li>
+                          <span>Жиры</span>
+                          36 г
+                        </li>
+                        <li>
+                          <span>Углеводы</span>
+                          63 г
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="card-product__price">1 250 ₽</div>
+                    <div class="card-product__title">
+                      Салат с томатами и бурратой
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="btn-s s-menu__btn-more _pearl" data-more-btn-menu>Показать ещё</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-pampas s-reserve" id="s-reserve">
+  <div class="container">
+    <div class="s-reserve__wrap">
+      <div class="s-reserve__gallery">
+        <img src="img/reserve.jpg" alt="image" />
+      </div>
+      <div class="s-reserve__body">
+        <div class="s-reserve__form-wrap">
+          <div class="s-reserve__head">
+            <h2 class="s-title">Забронировать столик</h2>
+            <p class="s-reserve__content">
+              Оставьте контакты, и мы свяжемся с вами для подтверждения брони
+            </p>
+          </div>
+          <form action="#" class="s-reserve__form">
+            <div class="form-grid">
+              <div class="form-control">
+                <input type="text" placeholder="Ваше имя" class="input" />
+              </div>
+              <div class="form-control">
+                <input
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__"
+                  class="input"
+                />
+              </div>
+              <div class="form-control">
+                <input type="text" placeholder="Удобное время" class="input" />
+              </div>
+              <div class="form-control">
+                <input
+                  type="number"
+                  placeholder="Кол-во гостей"
+                  class="input"
+                />
+              </div>
+            </div>
+            <div class="form-bottom">
+              <div class="check-wrap">
+                <span class="wpcf7-form-control-wrap">
+                  <span
+                    class="wpcf7-form-control wpcf7-acceptance wpcf7-not-valid"
+                  >
+                    <span class="wpcf7-list-item">
+                      <label>
+                        <input type="checkbox" />
+                        <span class="wpcf7-list-item-label">
+                          <span>
+                            Я соглашаюсь с
+                            <a href="/personal-data/" target="_blank">
+                              Правилами обработки персональных данных
+                            </a>
+                            и
+                            <a href="/privacy-policy/">
+                              Политикой конфиденциальности
+                            </a>
+                          </span>
+                        </span>
+                      </label>
+                    </span>
+                  </span>
+                </span>
+              </div>
+              <button class="btn-s">Забронировать столик</button>
+            </div>
+          </form>
+        </div>
+        <div class="s-reserve__logo-wrap">
+          <picture>
+            <source srcset="img/logo-dawn.svg" media="(max-width: 767px)">
+            <img src="img/logo-dawn-rotate.svg" alt="logo">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="s-events sect-p bg-pampas" id="s-events">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">
+        Проведение мероприятий
+        <br />
+        в ресторане
+      </h2>
+    </div>
+    <div class="swiper s-events__slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>День рождения</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>Свадьба</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>Выпускной</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>День рождения</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>Свадьба</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="#" class="card-event">
+            <div class="card-event__gallery">
+              <img src="img/event.jpg" alt="image" />
+            </div>
+            <div class="card-event__btn">
+              <span>Выпускной</span>
+              <i class="icon-arrow-rotate"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-nav">
+      <div class="slider-pagination"></div>
+      <div class="slider-arrows">
+        <div class="slider-arrow _prev">
+          <i class="icon-arrow-prev"></i>
+        </div>
+        <div class="slider-arrow _next">
+          <i class="icon-arrow-next"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="s-items" id="s-items">
+  <div class="s-items__wrap">
+    <a href="#" class="s-items__item">
+      <img src="img/item.jpg" alt="background" class="s-items__item-img">
+      <div class="btn-s">
+        <span>Отметить праздник или закрыть зал</span>
+        <i class="icon-arrow-rotate"></i>
+      </div>
+    </a>
+    <a href="#" class="s-items__item">
+      <img src="img/item.jpg" alt="background" class="s-items__item-img">
+      <div class="btn-s">
+        <span>Подарочные сертификаты</span>
+        <i class="icon-arrow-rotate"></i>
+      </div>
+    </a>
+  </div>
+</section>
+    <section class="sect-p s-poster bg-pampas" id="s-poster">
+  <img src="img/branch-opacity-r.png" alt="decor" class="s-poster__decor-bg" />
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Афиша и мероприятия</h2>
+    </div>
+    <div class="s-poster__wrap">
+      <div class="s-poster__col">
+        <a href="#" class="btn-s s-poster__btn">
+          <span>Все мероприятия</span>
+          <i class="icon-arrow-rotate"></i>
+        </a>
+        <a href="#" class="card-i" data-da=".s-poster__grid, 1025, 0">
+          <div class="card-i__gallery">
+            <img src="img/poster.jpg" alt="image" />
+          </div>
+          <div class="card-i__info">
+            <div class="card-i__date">26.10.2026</div>
+            <div class="card-i__type">Афиша</div>
+          </div>
+          <div class="card-i__title">
+            <span>
+              Вечер живой музыки в «Гартен». Вокал и фортепиано в камерном зале
+            </span>
+            <i class="icon-arrow-rotate"></i>
+          </div>
+        </a>
+      </div>
+      <div class="s-poster__grid">
+        <a href="#" class="card-i">
+          <div class="card-i__gallery">
+            <img src="img/poster.jpg" alt="image" />
+          </div>
+          <div class="card-i__info">
+            <div class="card-i__date">26.10.2026</div>
+            <div class="card-i__type">Афиша</div>
+          </div>
+          <div class="card-i__title">
+            <span>
+              Вечер живой музыки в «Гартен». Вокал и фортепиано в камерном зале
+            </span>
+            <i class="icon-arrow-rotate"></i>
+          </div>
+        </a>
+        <a href="#" class="card-i">
+          <div class="card-i__gallery">
+            <img src="img/poster.jpg" alt="image" />
+          </div>
+          <div class="card-i__info">
+            <div class="card-i__date">26.10.2026</div>
+            <div class="card-i__type">Афиша</div>
+          </div>
+          <div class="card-i__title">
+            <span>
+              Вечер живой музыки в «Гартен». Вокал и фортепиано в камерном зале
+            </span>
+            <i class="icon-arrow-rotate"></i>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="sect-p bg-pampas s-contacts" id="s-contacts">
+  <div class="container">
+    <div class="sect-head">
+      <h2 class="s-title">Где мы находимся</h2>
+    </div>
+    <div class="s-contacts__wrap">
+      <div class="s-contacts__main">
+        <div class="s-contacts__item">
+          <div class="item-name">Телефон для брони</div>
+          <a href="tel:+78888888888" class="item-tel">+7 (888) 888-88-88</a>
+        </div>
+        <div class="s-contacts__item">
+          <div class="item-name">Мессенджеры</div>
+          <div class="social">
+            <a href="#" target="_blank" rel="nofollow" class="social-item _tg">
+              <i class="icon-tg"></i>
+            </a>
+            <a href="#" target="_blank" rel="nofollow" class="social-item _max">
+              <i class="icon-max"></i>
+            </a>
+          </div>
+        </div>
+        <div class="s-contacts__item">
+          <div class="item-name">Телефон для брони</div>
+          <div class="item-text">г. Калининград, ул. Пушкина, д. 8</div>
+        </div>
+        <div class="s-contacts__item">
+          <div class="item-name">График работы</div>
+          <div class="item-text">Сейчас работает до 08:00</div>
+        </div>
+        <div class="s-contacts__buttons">
+          <a href="#" target="_blank" rel="nofollow" class="btn-s">
+            <span>Заказать такси</span>
+            <i class="icon-arrow-rotate"></i>
+          </a>
+          <a href="#" target="_blank" rel="nofollow" class="btn-s _outline">
+            <span>Как проехать</span>
+            <i class="icon-arrow-rotate"></i>
+          </a>
+        </div>
+      </div>
+      <div
+        class="map s-contacts__map"
+        data-center="[54.717609569952316,20.472937499999972]"
+        data-icon="img/location-icon.svg"
+        data-zoom="17"
+      ></div>
+    </div>
+  </div>
+</section>
+
   </main>
 
   <footer class="footer">
@@ -1152,6 +1534,6 @@
 <script src="./files/inputmask/inputmask.min.js"></script>
 
   
-  <script src="./js/app.js?ver=mxd4heih"></script>
+  <script src="./js/app.js?ver=@@versions.js"></script>
 </body>
 </html>

@@ -3,17 +3,19 @@ export default function burger() {
 
   if (burger) {
     const burgerOverlay = document.querySelector("#burger-overlay");
-    const burgerOpen = document.querySelector("#burger-open");
+    const burgerOpens = document.querySelectorAll("[data-burger-open]");
     const burgerCloses = document.querySelectorAll("[data-burger-close]");
     const burgerTabButtons = burger.querySelectorAll("[data-burger-tab-btn]");
 
-    burgerOpen.addEventListener("click", () => {
-      if (burger.classList.contains("_open")) {
-        handleClose();
-      } else {
-        handleOpen();
-      }
-    });
+    burgerOpens.forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (burger.classList.contains("_open")) {
+          handleClose();
+        } else {
+          handleOpen();
+        }
+      });
+    })
     burgerCloses.forEach((btn) => btn.addEventListener("click", handleClose));
 
     function updateHeightBurger() {

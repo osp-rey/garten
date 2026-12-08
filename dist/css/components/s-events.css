@@ -1,0 +1,31 @@
+.s-events__slider .swiper-slide {
+  box-sizing: border-box;
+  height: auto !important;
+}
+
+@media (min-width: 768px) {
+  .s-events__slider .swiper-slide:nth-child(odd) .card-event {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (max-width: 1025px) {
+  .s-events {
+    overflow: hidden;
+  }
+
+  .s-events__slider {
+    overflow: visible !important;
+  }
+
+  .s-events__slider .swiper-slide {
+    width: 500px !important;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .s-events__slider .swiper-slide {
+    width: 355px !important;
+  }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  @@include("components/head.html")
+</head>
+<body class="body">
+
+  @@include("components/header.html")
+  @@include("components/burger.html")
+  @@include("components/modals.html")
+  
+  <main>
+    @@include("components/s-menu-archive.html")  
+    @@include("components/s-brone.html")
+    @@include("components/s-chef.html")
+    @@include("components/s-gallery.html", {"title": "Атмосфера ресторана"})
+    @@include("components/s-poster.html")
+    @@include("components/s-contacts.html")
+  </main>
+
+  @@include("components/footer.html")
+  
+  <script src="./js/app.js?ver=@@versions.js"></script>
+</body>
+</html>

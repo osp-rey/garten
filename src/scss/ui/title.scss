@@ -22,4 +22,39 @@
   @include tablet {
     font-size: 32px;
   }
+  @include tablet-min {
+    font-size: 28px;
+  }
+
+  &._main {
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    @include tablet-min {
+      font-size: 24px;
+    }
+  }
+}
+
+.t-title {
+  font-weight: 400;
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+
+  @include laptop {
+    font-size: 28px;
+  }
+  @include laptop-middle {
+    font-size: 26px;
+  }
+  @include laptop-min {
+    font-size: 22px;
+  }
+  @include tablet {
+    font-size: 18px;
+  }
+  @include tablet-min {
+    font-size: 16px;
+  }
 }

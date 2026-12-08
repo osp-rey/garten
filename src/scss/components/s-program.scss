@@ -1,0 +1,142 @@
+@use "../base/templates" as *;
+@use "../base/media" as *;
+
+.s-program {
+  @include laptop-middle {
+    overflow: hidden;
+  }
+  &__slider {
+    .swiper-wrapper {
+      gap: 2px;
+      @include laptop-middle {
+        gap: 0;
+      }
+    }
+    @include laptop-middle {
+      overflow: visible !important;
+    }
+  }
+  &__item {
+    box-sizing: border-box;
+    display: flex;
+    align-items: end;
+    flex: 1;
+    min-height: 700px;
+    overflow: hidden;
+    color: white;
+    width: auto !important;
+    padding: 50px;
+    z-index: 1;
+    padding: 50px;
+    cursor: pointer;
+    user-select: none;
+
+    transition: flex 0.4s ease;
+
+    @include desktop {
+      min-height: 600px;
+    }
+    @include laptop {
+      padding: 35px;
+    }
+    @include laptop-middle {
+      display: block;
+      flex: none !important;
+      width: 420px !important;
+      color: var(--black);
+      padding: 0;
+      min-height: auto;
+    }
+    @include tablet {
+      width: 355px !important;
+    }
+
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: -1;
+      @include laptop-middle {
+        display: none;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      &._active {
+        flex: 0 0 59%;
+        user-select: all;
+
+        .s-program__item-title {
+          position: static;
+          writing-mode: horizontal-tb;
+          transform: rotate(0deg);
+        }
+        .s-program__item-content {
+          opacity: 1;
+          visibility: visible;
+          transform: translateY(0);
+        }
+      }
+    }
+  }
+  &__item-img {
+    position: absolute;
+    display: block;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+    z-index: -2;
+    @include laptop-middle {
+      pointer-events: all;
+      position: static;
+      width: 100%;
+      aspect-ratio: 1/0.68;
+    }
+  }
+  &__item-body {
+    max-width: 600px;
+    @include laptop-middle {
+      margin-top: 30px;
+    }
+    @include laptop-min {
+      margin-top: 20px;
+    }
+  }
+  &__item-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+    bottom: 50px;
+    writing-mode: vertical-rl;
+
+    @include laptop {
+      bottom: 35px;
+    }
+    @include laptop-middle {
+      position: static;
+      writing-mode: horizontal-tb;
+      transform: rotate(0);
+    }
+  }
+  &__item-content {
+    margin-top: 20px;
+    transform: translateY(-30px);
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease,
+      visibility 0.3s ease;
+    @include laptop-middle {
+      margin-top: 20px;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+}

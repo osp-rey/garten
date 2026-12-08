@@ -25,20 +25,20 @@
   --radius-lt-big: 70px 0px 0px 0px;
   --radius-lb-big: 0px 0px 0px 70px;
 
-  --offset-left: 140px;
+  --offset-side: 140px;
 
   @include desktop {
-    --offset-left: 80px;
+    --offset-side: 80px;
   }
   @include laptop {
-    --offset-left: 50px;
+    --offset-side: 50px;
     --radius-rt-big: 0px 55px 0px 0px;
     --radius-rb-big: 0px 0px 55px 0px;
     --radius-lt-big: 55px 0px 0px 0px;
     --radius-lb-big: 0px 0px 0px 55px;
   }
   @include laptop-min {
-    --offset-left: 0px;
+    --offset-side: 0px;
 
     --radius-rt-big: 0px 40px 0px 0px;
     --radius-rb-big: 0px 0px 40px 0px;

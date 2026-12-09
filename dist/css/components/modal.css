@@ -13,6 +13,10 @@
   padding: 50px;
 }
 
+.modal__content {
+  margin-top: 20px;
+}
+
 .modal__body {
   width: 100%;
 }
@@ -154,6 +158,12 @@
     left: auto;
     position: static;
     margin: 0px 0px 10px auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .modal__title {
+    font-size: 22px !important;
   }
 }
 

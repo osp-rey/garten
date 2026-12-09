@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  @@include("components/head.html")
+</head>
+<body class="body">
+
+  @@include("components/header.html")
+  @@include("components/burger.html")
+  @@include("components/modals.html")
+  
+  <main>
+    <section class="s-intro">
+      <div class="container">
+        <div class="s-intro__wrap">
+          <div class="s-intro__main">
+            <div class="breadcrumbs">
+              <div class="aioseo-breadcrumbs">
+                <span class="aioseo-breadcrumb">
+                  <a href="/" title="Главная">Главная</a>
+                </span>
+                <span class="aioseo-breadcrumb-separator">»</span>
+                <span class="aioseo-breadcrumb">
+                  <a href="/" title="Афиша и мероприятия">Афиша и мероприятия</a>
+                </span>
+                <span class="aioseo-breadcrumb-separator">»</span>
+                <span class="aioseo-breadcrumb">
+                  Сейчас всё чаще звучит грохот грома грядущих изменений
+                </span>
+              </div>
+            </div>
+            <h1 class="s-title s-intro__title">
+              Сейчас всё чаще звучит грохот грома грядущих изменений
+            </h1>
+            <div class="s-intro__info">
+              <span>Новости</span>
+              <span>26.10.2026</span>
+            </div>
+            <div class="s-intro__buttons">
+              <a href="#modal-brone" data-fancybox class="btn-s">
+                <span>Забронировать столик</span>
+                <i class="icon-arrow-rotate"></i>
+              </a>
+              <a href="#" class="btn-s _outline">
+                <span>Купить билет</span>
+                <i class="icon-arrow-rotate"></i>
+              </a>
+            </div>
+            <div class="content-box s-intro__content">
+              <p>
+                Господа, укрепление и развитие внутренней структуры выявляет срочную
+                потребность дальнейших направлений развития. И нет сомнений, что
+                сторонники тоталитаризма в науке представляют собой не что иное, как
+                квинтэссенцию победы маркетинга над разумом и должны быть объединены в
+                целые кластеры себе подобных! Прежде всего, высокое качество позиционных
+                исследований прекрасно подходит для реализации распределения внутренних
+                резервов и ресурсов. В частности, перспективное планирование
+                обеспечивает широкому кругу (специалистов) участие в формировании модели
+                развития.
+              </p>
+            </div>
+          </div>
+          <div class="s-intro__plug"></div>
+        </div>
+      </div>
+      <a href="@img/bann.jpg" data-fancybox class="s-intro__gallery">
+        <div class="s-intro__gallery-inside">
+          <img src="@img/intro-poster.jpg" alt="image" class="s-intro__img">
+          <div class="btn-play _white">
+            <i class="icon-play"></i>
+          </div>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  @@include("components/footer.html")
+  
+  <script src="./js/app.js?ver=@@versions.js"></script>
+</body>
+</html>

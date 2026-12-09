@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  @@include("components/head.html")
+</head>
+<body class="body">
+
+  @@include("components/header.html")
+  @@include("components/burger.html")
+  @@include("components/modals.html")
+  
+  <main>
+    <div class="sect-main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <div class="aioseo-breadcrumbs">
+            <span class="aioseo-breadcrumb">
+              <a href="/" title="Главная">Главная</a>
+            </span>
+            <span class="aioseo-breadcrumb-separator">»</span>
+            <span class="aioseo-breadcrumb">Контакты</span>
+          </div>
+        </div>
+        <h1 class="s-title">Контакты</h1>
+      </div>
+    </div>
+    @@include("components/s-contacts-main.html") 
+    @@include("components/s-brone.html")  
+  </main>
+
+  @@include("components/footer.html")
+  
+  <script src="./js/app.js?ver=@@versions.js"></script>
+</body>
+</html>

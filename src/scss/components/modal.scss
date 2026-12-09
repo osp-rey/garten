@@ -17,6 +17,15 @@
     padding: 40px 20px;
   }
 
+  &__title {
+    @include tablet {
+      font-size: 22px !important;
+    }
+  }
+  &__content {
+    margin-top: 20px;
+  }
+
   &__body {
     width: 100%;
   }

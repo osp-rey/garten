@@ -2,6 +2,7 @@ import anchors from "./functions/anchors.js";
 import burger from "./functions/burger.js";
 import buttonsNote from "./functions/buttonsNote.js";
 import changeModalTitle from "./functions/changeModalTitle.js";
+import handleSubmitCf7 from "./functions/handleSubmitCf7.js";
 import headerScroll from "./functions/headerScroll.js";
 import heroSect from "./functions/heroSect.js";
 import inputmask from "./functions/inputmask.js";
@@ -34,6 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
   moreMenu();
   anchors();
   programToggle();
+  handleSubmitCf7();
 
   Fancybox.bind("[data-fancybox]", {
     closeButton: false,
